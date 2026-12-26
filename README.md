@@ -8,7 +8,8 @@
 
 ---
 
-![Главное окно Telegram Desktop Fix с активным подключением](assets/screenshot.png)
+![Главное окно Telegram Desktop Fix с активным подключением]<img width="900" height="590" alt="image" src="https://github.com/user-attachments/assets/a13384b4-9910-4c3d-83d0-2676ebccf572" />
+
 
 ## ⚡ Быстрый старт
 
