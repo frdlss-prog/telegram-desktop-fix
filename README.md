@@ -81,7 +81,9 @@ Telegram Desktop подключается к локальному MTProto-про
 
 При проверке 26.12.2026 VirusTotal показал **0 срабатываний из 68** для EXE версии 0.1.0. Один движок не завершил проверку по тайм-ауту, а несколько мобильных движков не поддерживают формат Windows EXE. [Отчёт на VirusTotal](https://www.virustotal.com/gui/file/a781a4635f92003dc21b1773979f26103cfa70fa78ec7351aac3acafb61b3834)
 
-![VirusTotal: 0 срабатываний из 68 для Telegram Desktop Fix 0.1.0](assets/virustotal.png)
+![VirusTotal: 0 срабатываний из 68 для Telegram Desktop Fix 0.1.0]<img width="1682" height="1239" alt="image" src="https://github.com/user-attachments/assets/647e842a-06f2-408b-972a-427b8bbcab1a" />
+
+
 
 **SHA-256 файла `telegram-desktop-fix.exe` версии 0.1.0**, подготовленного к релизу:
 
